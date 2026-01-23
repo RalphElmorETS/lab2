@@ -48,16 +48,6 @@ public class Transcript {
         return  repFinal.toString();
     }
     public static void main(String[] args) {
-        /*
-        * LOG100 A 87.5
-          GTI121 B 68.5
-          LOG121 E 0.0
-          LOG320 B 70.5
-          MAT144 C 57.0
-          MAT210 E 25.0
-          MAT350 B 74.99
-        * */
-
         Grade[] myGrades = new Grade[] {
                 new Grade("LOG", 100, 87.5f),
                 new Grade("GTI", 121, 68.5f),

@@ -105,5 +105,21 @@ public class Grade {
         return this.department+this.courseNum + " " + this.letter + " " + this.percent;
     }
 
+    public static void main(String[] args) {
+        Grade[] myGrades = new Grade[] {
+                new Grade("LOG", 100, 'A'),
+                new Grade("GTI", 121, 68.5f),
+                new Grade("LOG", 121),
+                new Grade("LOG", 320, 'B'),
+                new Grade("MAT", 144, 57.0f),
+                new Grade("MAT", 210, 'E'),
+                new Grade("MAT", 350, 74.99f)
+        };
 
+        for(Grade grade : myGrades){
+            System.out.println(grade.convertToString());
+        }
+
+    }
 }
+
