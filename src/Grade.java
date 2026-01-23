@@ -4,6 +4,8 @@ public class Grade {
     private int courseNum;
     private float percent;
     private char letter;
+    private static int INSTANCECOUNT;
+
 
 
     public static final double[] INTERVALE = {
@@ -17,6 +19,7 @@ public class Grade {
         this.courseNum = courseNum;
         this.letter = LETTRES[4];
         this.percent = (float) INTERVALE[5];
+        INSTANCECOUNT ++;
 
     }
     public Grade(String departement, int courseNum, float percent) {
@@ -24,12 +27,14 @@ public class Grade {
         this.courseNum = courseNum;
         this.percent = percent;
         assignerLettre();
+        INSTANCECOUNT ++;
     }
     public Grade(String departement, int courseNum, char letter) {
         this.department = departement;
         this.courseNum = courseNum;
         this.letter = letter;
         assignerPourcentage();
+        INSTANCECOUNT ++;
     }
 
     public void assignerPourcentage(){
@@ -92,6 +97,13 @@ public class Grade {
         return letter;
     }
 
+    public static int getInstanceCount() {
+        return INSTANCECOUNT;
+    }
+
+    public String convertToString(){
+        return this.department+this.courseNum + " " + this.letter + " " + this.percent;
+    }
 
 
 }
